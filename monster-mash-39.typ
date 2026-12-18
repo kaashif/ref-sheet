@@ -78,7 +78,7 @@ table(
 #v(2pt)
 
 #grid(columns: (1fr, 1fr, 1fr), gutter: 4pt, align: top)[
-  #card("Be'lakor", note: "MONSTER | FLY | PSYKER | Stealth | Deep Strike | Deadly Demise D6")[
+  #card("Be'lakor", note: "WARLORD | MONSTER | FLY | PSYKER | Stealth | Deep Strike | Deadly Demise D6")[
     #stats(([Be'lakor], [12"], [11], [3+/4++], [20], [6+], [5]))
     #v(1pt)
     #weapons((
@@ -87,12 +87,13 @@ table(
       [Blade - strike], [M], [7], [#damaged-hit([2+])], [14], [-4 #linebreak() #r("-5*")], [D6+1], [Devs],
       [Blade - sweep], [M], [14], [#damaged-hit([2+])], [8], [-3 #linebreak() #r("-4*")], [1], [Sustained 1],
     ))
+    - *Strategic Commander:* #r("+1 CP") at the start of each battle round unless destroyed. Only your mandatory Warlord triggers it. Separately, gain 1 core CP each player’s turn.
     - *Dark Master:* #r("Shadow*") area within 6" is your Shadow of Chaos.
-    - *Shadow Form:* choose at start of each battle round; lasts that round:
+    - *Shadow Form (Psychic):* choose at start of each battle round for that round:
       #linebreak() *Wreathed:* #r("18\"*") friendly Daemon units within 6" can only be shot by models within 18".
-      #linebreak() #r("Pall* (enemy aura):") #p("THEIR", "Command") Battle-shock step: enemies within 9" below Starting Strength test (single models: any lost W). Each enemy failed Battle-shock within 9" heals Be'lakor D3.
+      #linebreak() #r("Pall* (enemy aura):") #p("THEIR", "Command") Battle-shock step: enemies within 9" below Starting Strength test (single models: any lost W). One test per unit in this step. Each enemy failed Battle-shock within 9" heals Be'lakor D3.
       #linebreak() *Shadow Lord:* #r("RR1*") friendly Daemon units within 6" re-roll Hit 1s.
-    - *Damaged 1-7W:* #r("Hit**") at 1-7W: -1 to Hit. Psychic may ignore; Torrent auto-hits.
+    - *Damaged 1-7W:* #r("Hit**") -1 to Hit. Psychic weapons can ignore Hit and BS/WS modifiers.
   ]
   #gap
   #card("Great Unclean One", note: [MONSTER | NURGLE | PSYKER | Deep Strike | Deadly Demise D6])[
@@ -105,9 +106,9 @@ table(
       [Bilesword - sweep], [M], [12], [#damaged-hit([2+])], [7], [-1 #linebreak() #r("-2*")], [1], [Lethal, #r("Enemy T-1*")],
     ))
     - #r("Nurgle auras* 6\":") friendly Nurgle Daemons are in Shadow and have +1 T (self included; T12 / #r("13*") above).
-    - #r("Enemy T-1* = Nurgle's Rot:") end of #p("YOUR", "Movement"), choose enemy within 12": #r("-1 T to that selected enemy") until start of #p("YOUR NEXT", "Movement").
+    - #r("Enemy T-1* = Nurgle's Rot (Psychic):") end of #p("YOUR", "Movement"), choose enemy within 12": #r("-1 T to that selected enemy") until start of #p("YOUR NEXT", "Movement").
     - *Endless Gift:* #r("5+++*") = FNP 5+, replaces native 6+; no extra Shadow bonus.
-    - *Damaged 1-7W:* #r("Hit**") at 1-7W: -1 to Hit. Psychic may ignore; Torrent auto-hits.
+    - *Damaged 1-7W:* #r("Hit**") -1 to Hit. Vomit auto-hits.
   ]
   #gap
   #card("Flesh Hounds", note: "BEAST | KHORNE | Deep Strike")[
@@ -133,8 +134,8 @@ table(
     ))
     - #r("Tzeentch auras* 6\":") friendly Tzeentch Daemons are in Shadow; +1 S to their ranged attacks.
     - #r("* profiles: self aura +1S AND Everstave in Shadow +2S/+6\" range (inches).") Self qualifies for own Shadow aura. Everstave outside Shadow: +1S/+3" instead.
-    - *Master of Magicks:* #p("YOUR", "Shooting"): select #r("Sustained Hits D3*") for Bolt only until end of #p("YOUR", "Shooting"). Selected option; alternatives: Ignores Cover / Lethal Hits. Rod unaffected.
-    - *Damaged 1-7W:* #r("Hit**") at 1-7W: -1 to Hit. Psychic may ignore; Torrent auto-hits.
+    - *Master of Magicks (Psychic):* #p("YOUR", "Shooting"): select #r("Sustained Hits D3*") for Bolt only until end of #p("YOUR", "Shooting"). Selected option; alternatives: Ignores Cover / Lethal Hits. Rod unaffected.
+    - *Damaged 1-7W:* #r("Hit**") -1 to Hit. All equipped weapons are Psychic and can ignore Hit and BS/WS modifiers.
   ]
   #gap
   #rect(width: 100%, stroke: 2pt + attachment-red, inset: 2pt, radius: 1pt)[
@@ -143,7 +144,7 @@ table(
       #v(1pt)
       #weapons(([Marotter], [M], [4], [#hit([3+])], [5], [0 #linebreak() #r("-1*")], [1], [Lethal]))
       - *Disease of Mirth:* start of #p("EITHER PLAYER'S", "Fight"), each enemy unit within 6" of the Bilepiper tests Battle-shock except Monsters and Vehicles.
-      - *Jolly Gutpipes:* while leading, +1 Move (#r("M6*")) and optional Advance re-rolls for the unit. Icon #r("Ld6+*"), instrument +1 Charge while bearers live.
+      - *Jolly Gutpipes:* while leading, #r("+1 Move (M6*)") and re-roll Advances. Keeps both if bodyguards die. Icon #r("Ld6+*"), instrument +1 Charge while bearers live.
       - #r("GUO within 6\": T6* and Shadow.")
     ]
     #gap
@@ -161,6 +162,7 @@ table(
     #stats(([Nurgling], [5"], [3 #linebreak() #r("4*")], [7+/5++], [4], [8+], [0]))
     #v(1pt)
     #weapons(([Claws and teeth], [M], [4], [#hit([5+])], [2], [0 #linebreak() #r("-1*")], [1], [Lethal]))
+    - *Infiltrators:* deploy >8" horizontally from both enemy deployment zone and all enemy units.
     - *Mischief Makers:* when a non-Titanic enemy in Engagement Range is picked to fight, it suffers #r("-1 to all melee Hit rolls") until end of #p("EITHER PLAYER'S", "Fight"), even against other targets.
     - #r("GUO within 6\": T4* and Shadow.")
   ]
@@ -213,7 +215,7 @@ table(
     #v(1pt)
     #weapons(([Lamprey bite], [M], [3], [#hit([3+])], [6], [-2 #linebreak() #r("-3*")], [2], [Anti-Monster 4+, Anti-Vehicle 4+]))
     - *Slashing Dive:* #p("YOUR", "Movement"), after a Normal move: select one enemy moved over; roll 1D6 per Screamer in unit, each 4+ = 1 mortal wound.
-    - No dive after Advance, Fall Back or arrival. No native Devs: Anti 4+ guarantees wounds vs listed targets, not mortals.
+    - No dive after Advance, Fall Back or arrival. No native Devs: unmodified Wound rolls of 4+ score critical wounds against Monsters and Vehicles, dealing normal damage.
     - #r("LoC Shadow* within 6\".") Its Strength aura is ranged only; bites unchanged.
   ]
 
