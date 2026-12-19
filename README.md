@@ -25,3 +25,7 @@ The [Chaos Daemons Anki deck](https://kaashif.github.io/ref-sheet/output/anki/ch
 - `output/pdf/tsons-grand-coven-2000-reference.pdf` is the one-page A4 portrait Grand Coven sheet for the New Recruit v35.82 roster.
 - `necrons-reference.pdf` is the Triple C'tan Awakened Dynasty sheet built from `necrons_list`.
 - `necrons-nekrosor-reference.pdf` is the Nekrosor Awakened Dynasty sheet built from `necrons_nekrosor_list`.
+
+## Monster Mash with a Bloodthirster
+
+[Print the one-page reference](output/pdf/monster-mash-bloodthirster.pdf) · [Army list](monster-mash-bloodthirster.txt) · [Typst source](monster-mash-bloodthirster.typ) · [Rules and build notes](rules/monster-mash-bloodthirster.md)
