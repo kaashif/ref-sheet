@@ -183,12 +183,12 @@ table(
     #v(1pt)
     #weapons((
       [Bellow of fury], [12"], [2D6], [-], [8], [-1 #linebreak() #r("-2*")], [1], [Ignores Cover, Torrent],
-      [Slaughter - strike], [M], [8 #linebreak() #r("9*") #linebreak() #text(size: 5pt, fill: red, weight: "bold", "11**")], [#khit("2+")], [16], [-4 #linebreak() #r("-5*")], [6], [-],
-      [Slaughter - sweep], [M], [16 #linebreak() #r("17*") #linebreak() #text(size: 5pt, fill: red, weight: "bold", "19**")], [#khit("2+")], [8], [-2 #linebreak() #r("-3*")], [2], [-],
+      [Slaughter - strike], [M], [*9* #linebreak() #r("11*")], [#khit("2+")], [16], [-4 #linebreak() #r("-5*")], [6], [-],
+      [Slaughter - sweep], [M], [*17* #linebreak() #r("19*")], [#khit("2+")], [8], [-2 #linebreak() #r("-3*")], [2], [-],
     ))
-    - #r("Khorne auras* 6\":") friendly Khorne Daemons gain Shadow and +1 melee A, including self (#r("9* / 17*")).
+    - #r("Khorne auras* 6\":") friendly Khorne Daemons gain Shadow and +1 melee A. *Already included above.*
     - *Murderlust:* can charge after Advancing for free, even outside Shadow.
-    - *Damaged 1-7W:* #r("A**") = +2 A to Slaughter and Carnage: #r("11 strike / 19 sweep") with aura. No damaged Hit penalty.
+    - #r("Damaged 1–7W*") adds 2 melee attacks. Use #r("11 strike / 19 sweep"). No Hit penalty.
     - *Rapid Ingress - 1 CP:* end of #p("THEIR", "Movement"), round 2 onwards. Set up from reserves behind cover for the next charge.
     - Cannot Fly. #r("Bloodthirster*") within 6" gives +1 melee Hit and Shadow.
   ]
