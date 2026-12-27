@@ -106,7 +106,7 @@ table(
   ]
   #gap
   #card("Great Unclean One", note: [MONSTER | NURGLE | PSYKER | Deep Strike | Deadly Demise D6])[
-    #stats(([GUO], [7"], [12 #linebreak() #r("13*")], [5+/4++ #linebreak() #r("5+++*")], [20], [6+], [5]))
+    #stats(([GUO], [7"], [*13*], [5+/4++ #linebreak() #r("5+++*")], [20], [6+], [5]))
     #v(1pt)
     #weapons((
       [Plague flail], [6"], [D6+1], [#hit([3+ #r("4+**")])], [7], [-2 #linebreak() #r("-3*")], [2], [#r("Enemy T-1*")],
@@ -114,7 +114,7 @@ table(
       [Bilesword - strike], [M], [6], [#damaged-hit([2+])], [10], [-2 #linebreak() #r("-3*")], [D6+1], [Lethal, #r("Enemy T-1*")],
       [Bilesword - sweep], [M], [12], [#damaged-hit([2+])], [7], [-1 #linebreak() #r("-2*")], [1], [Lethal, #r("Enemy T-1*")],
     ))
-    - #r("Nurgle auras* 6\":") friendly Nurgle Daemons gain Shadow and +1 T, including self (#r("T13*")).
+    - #r("Nurgle auras* 6\":") friendly Nurgle Daemons gain Shadow and +1 T. *Already included in T13.*
     - #r("Enemy T-1* = Nurgle's Rot (Psychic):") end of #p("YOUR", "Movement"), choose enemy within 12": #r("-1 T to that selected enemy") until start of #p("YOUR NEXT", "Movement").
     - *Endless Gift:* #r("5+++*") = FNP 5+, replaces native 6+. No extra Shadow bonus.
     - *Damaged 1-7W:* #r("Hit**") -1 to Hit. Vomit auto-hits.
