@@ -16,6 +16,10 @@ GitHub Pages now opens the [Chaos Daemons Warp Rifts PDF](https://kaashif.github
 
 The [Chaos Daemons Anki deck](https://kaashif.github.io/ref-sheet/output/anki/chaos-daemons-skullmaster.apkg) contains 116 cards covering this roster's abilities, army/detachment rules, six stratagems, both selected enhancements, both players' primary scoring across all five Take and Hold matchups, and a buff/support checklist for each unit. See [deck coverage and rebuilding instructions](anki/README.md). Import or re-import the `.apkg` in Anki using **File > Import**.
 
+## Monster Mash with Flamers and two Flesh Hound packs
+
+[Print the one-page A4 sheet](output/pdf/monster-mash-flamers.pdf) · [Planner roster](monster-mash-flamers.json) · [Typst source](monster-mash-flamers.typ) · [Rules and build notes](rules/monster-mash-flamers.md)
+
 ## Additional reference sheets
 
 - [Monster Mash v39.17](output/pdf/monster-mash-39.pdf) covers the [1,995-point roster](monster_mash_39_list) on one A4 page. Rebuild with `typst compile monster-mash-39.typ output/pdf/monster-mash-39.pdf`. It uses the [Skullmaster sheet and audit](rules/chaos-daemons-skullmaster-audit-2026-11-01.md) with Flamers removed. The [Chaos Daemons faction pack](https://assets.warhammer-community.com/eng_22-07_warhammer_40%2C000_faction_pack_chaos_daemons-lycqqrymwe-qogh4b5yly.pdf) supplies the Bilepiper and Nurgling profiles, Jolly Gutpipes, Disease of Mirth, Mischief Makers and the Battleline return option for Plaguebearers and Nurglings. [December rules check](rules/monster-mash-39-audit.md) covers Be’lakor’s mandatory Warlord role and CP income.

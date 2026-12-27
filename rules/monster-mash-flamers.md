@@ -1,0 +1,19 @@
+# Monster Mash with Flamers and two Flesh Hound packs
+
+The [saved list](../monster-mash-flamers.json) is an exact copy of the [40k-planner roster at c1864e0](https://github.com/kaashif/40k-planner/blob/c1864e0ecadeb8244dcb8e425dbe267eefdc3418/armies/daemons-2000.json). It supplies the model counts, points, enhancements and datasheet links. The player confirmed the weapons, icons and instruments. Compared with the [previous Bloodthirster list](monster-mash-bloodthirster.md), removing Sloppity Bilepiper and the Screamers and adding three Flamers and another five Flesh Hounds gives 1,990 − 55 − 80 + 65 + 80 = 2,000 points. Both enhancements are included.
+
+## Rules checked on 27 December 2026
+
+The [11th edition Chaos Daemons rules](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/) cover Shadow of Chaos, Warp Rifts, the six Daemonic Incursion stratagems and both enhancements. The [core rules](https://wahapedia.ru/wh40k11ed/the-rules/core-rules/) cover the timings and weapon interactions below.
+
+- [Plaguebearers](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Plaguebearers) move 5″ without Sloppity and lose his Advance re-roll. Their icon, instrument and Infected Outbreak remain. They and [Nurglings](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Nurglings) are the two Battleline units eligible for model returns through Daemonic Manifestation.
+- [Flamers](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Flamers) include one Pyrocaster. All three have the same weapons. Each can shoot after Falling Back. Fire Overwatch costs 1 CP at the end of the opponent’s Movement phase. Each model with range and visibility gets D6 automatic hits from Torrent against the chosen eligible target (§§15.08–09, 24.37).
+- Each [Flesh Hounds](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Flesh-Hounds) pack has a Gore Hound and four other models. Only its Gore Hound has burning roar. All five have fangs and a collar. The shared card applies independently to each pack, including its free return to Strategic Reserves when unengaged at the end of an opponent’s turn.
+- [Be’lakor](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Be-lakor) is the Warlord. Strategic Commander grants one additional CP at battle round start. His three Shadow Form modes are alternatives. Focused Shades calls for a hazard roll and a failure on 1–2 inflicts three mortal wounds (§06.03).
+- The [Great Unclean One](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Great-Unclean-One) has the bilesword, plague flail and The Endless Gift. Its 5+ Feel No Pain applies anywhere. Nurgle’s Rot lowers one selected enemy’s Toughness.
+- The [Bloodthirster](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodthirster) has the great axe and hellfire breath. A’rgath in its own Shadow gives 9 strike attacks at Strength 18 or 16 sweep attacks at Strength 12. [Skarbrand](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Skarbrand) within 6″ increases those to 10 or 17. Rapid Ingress is available from round two (§15.07).
+- The [Skullmaster](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Skullmaster) starts attached to six [Bloodcrushers](https://wahapedia.ru/wh40k11ed/factions/chaos-daemons/Bloodcrushers) with an icon and instrument. Count the leader for Brass Stampede. The core rules for attached units let him keep his own leading ability after the bodyguards die. Horns attack alongside the other melee weapons (§24.11).
+
+## Rebuild
+
+From the repository root with Arial available, run `typst compile monster-mash-flamers.typ output/pdf/monster-mash-flamers.pdf`. The [printable sheet](../output/pdf/monster-mash-flamers.pdf) fits one portrait A4 page. Typst checks the roster total and pack sizes. The profiles are hand-set and need review if the list changes.
