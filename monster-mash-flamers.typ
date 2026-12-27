@@ -140,7 +140,6 @@ table(
     - #r("Khorne auras*") within 6" including self: friendly Khorne Daemons are in Shadow and gain #r("+1 to melee Hit rolls*"). Unmodified 1 still fails.
     - *A’rgath, the King of Blades:* own Shadow gives #r("+2 A and S*") on axe (outside Shadow +1 each instead). Within 6" of Skarbrand add 1 A for #r("10 / 17**").
     - *Damaged 1-6W:* -1 Hit cancels own +1 in melee (still 2+). Breath auto-hits.
-    - *Advance and charge:* spend 1 CP on Warp Surge in #p("YOUR", "Charge") while in Shadow.
     - *Relentless Carnage:* end of #p("EITHER PLAYER'S", "Fight"), pick one engaged enemy. Roll #r("8D6"), each 4+ deals 1 mortal wound.
   ]
   #gap
