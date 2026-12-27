@@ -77,13 +77,6 @@ table(
 #let khit(skill) = [#hit(skill) #linebreak() #text(size: 5.5pt, fill: red, weight: "bold", "+1*")]
 #let gap = v(2.8pt)
 
-#grid(columns: (1fr, auto), gutter: 5pt, align: horizon)[
-  #text(size: 9pt, weight: "bold")[CHAOS DAEMONS - MONSTER MASH] #h(1fr)
-  #text(size: 6.7pt, weight: "bold", fill: teal)[11TH EDITION   /   DAEMONIC INCURSION   /   TAKE AND HOLD   /   FLAMERS + FLESH HOUNDS]
-]
-#line(length: 100%, stroke: 0.8pt + teal)
-#v(2pt)
-
 #grid(columns: (1fr, 1fr, 1fr), gutter: 4pt, align: top)[
   #card("Be'lakor", note: "WARLORD | MONSTER | FLY | PSYKER | Deep Strike | Deadly Demise D6")[
     #stats(([Be'lakor], [12"], [11], [3+/4++], [20], [6+], [5]))
