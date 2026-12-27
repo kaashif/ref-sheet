@@ -125,7 +125,6 @@ table(
     #v(1pt)
     #weapons(([Claws and teeth], [M], [4], [#hit([5+])], [2], [0 #linebreak() #r("-1*")], [1], [Lethal]))
     - *Infiltrators:* deploy >8" horizontally from enemy deployment zone and enemy units.
-    - *Screening:* OC 0. Denies standard Deep Strike within 8" of any base.
     - *Mischief Makers:* when a non-Titanic enemy in Engagement Range is picked to fight, it suffers #r("-1 to all melee Hit rolls") until end of #p("EITHER PLAYER'S", "Fight"), even against other targets.
     - #r("GUO within 6\": T4* and Shadow.")
   ]
