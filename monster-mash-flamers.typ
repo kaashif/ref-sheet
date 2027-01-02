@@ -80,6 +80,9 @@ table(
 #grid(columns: (1fr, 1fr, 1fr), gutter: 4pt, align: top)[
   #card("Be'lakor", note: "WARLORD | MONSTER | FLY | PSYKER | Deep Strike | Deadly Demise D6")[
     #stats(([Be'lakor], [12"], [11], [3+/4++], [20], [6+], [5]))
+    #block(width: 100%, fill: rgb("#ffdf44"), stroke: 1pt + black, inset: 1.6pt)[
+      #align(center)[#text(size: 11pt, weight: "black")[STEALTH] #h(2pt) #text(size: 8pt, weight: "bold")[Cover against ranged attacks]]
+    ]
     #v(1pt)
     #weapons((
       [Shades #linebreak() safe], [18"], [9], [#hit([2+])], [5], [-2 #linebreak() #r("-3*")], [1], [Devs, Ignores Cover, Psychic],
@@ -88,7 +91,6 @@ table(
       [Blade - sweep], [M], [14], [#damaged-hit([2+])], [8], [-3 #linebreak() #r("-4*")], [1], [Sustained 1],
     ))
     - *Strategic Commander:* #r("+1 CP") at round start if alive. Only the Warlord grants this. Both players also gain 1 core CP each turn.
-    - *Stealth:* cover against ranged attacks.
     - *Dark Master:* #r("Shadow*") area within 6" is your Shadow of Chaos.
     - *Shadow Form (Psychic):* pick ONE at round start for the round.
       #linebreak() *Wreathed:* #r("18\"*") friendly Daemon units within 6" can only be shot by models within 18".
