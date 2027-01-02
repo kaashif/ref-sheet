@@ -7,6 +7,7 @@
 #assert(roster.units.map(u => u.points).sum() == roster.pointsLimit)
 #set text(font: "Arial", size: 7.1pt, hyphenate: false)
 #set par(leading: 0.29em, spacing: 0.16em)
+#set list(spacing: 2.5pt, tight: false)
 
 #let ink = rgb("#171717")
 #let muted = rgb("#595959")
@@ -74,7 +75,12 @@ table(
 // Conditional Hit aura marker lives inside each eligible Hit cell.
 #let damaged-hit(skill) = [#skill #r("3+**") #linebreak() #text(size: 5pt, fill: red, weight: "bold", "RR1*")]
 #let hit(skill) = [#skill #linebreak() #text(size: 5pt, fill: red, weight: "bold", "RR1*")]
-#let khit(skill) = [#hit(skill) #linebreak() #text(size: 5.5pt, fill: red, weight: "bold", "+1*")]
+// Bloodthirster aura. At 2+ it can offset a penalty, but a natural 1 still fails.
+#let khit(skill) = hit(if skill == 2 {
+  [2+#r("*")]
+} else {
+  [#(str(skill) + "+")#linebreak()#r(str(skill - 1) + "+*")]
+})
 #let gap = v(2.8pt)
 
 #grid(columns: (1fr, 1fr, 1fr), gutter: 4pt, align: top)[
@@ -90,7 +96,7 @@ table(
       [Blade - strike], [M], [7], [#damaged-hit([2+])], [14], [-4 #linebreak() #r("-5*")], [D6+1], [Devs],
       [Blade - sweep], [M], [14], [#damaged-hit([2+])], [8], [-3 #linebreak() #r("-4*")], [1], [Sustained 1],
     ))
-    - *Strategic Commander:* #r("+1 CP") at round start if alive. Only the Warlord grants this. Both players also gain 1 core CP each turn.
+    - *Strategic Commander:* #r("+1 CP") at round start if alive.
     - *Dark Master:* #r("Shadow*") area within 6" is your Shadow of Chaos.
     - *Shadow Form (Psychic):* pick ONE at round start for the round.
       #linebreak() *Wreathed:* #r("18\"*") friendly Daemon units within 6" can only be shot by models within 18".
@@ -124,15 +130,17 @@ table(
     - #r("GUO within 6\": T4* and Shadow.")
   ]
 ][
+  #set text(size: 7.6pt)
+  #set par(leading: 0.47em)
   #card("Bloodthirster", note: "MONSTER | FLY | KHORNE | Deep Strike | Deadly Demise D6")[
     #stats(([Bloodthirster], [12"], [11], [3+/4++], [18], [6+], [5]))
     #v(1pt)
     #weapons((
       [Hellfire breath], [12"], [D6], [-], [5], [-1 #linebreak() #r("-2*")], [1], [Ignores Cover, Torrent],
-      [Great axe #linebreak() strike], [M], [7 #linebreak() #r("9*") #linebreak() #r("10**")], [#khit("2+")], [16 #linebreak() #r("18*")], [-4 #linebreak() #r("-5*")], [D6+2], [-],
-      [Great axe #linebreak() sweep], [M], [14 #linebreak() #r("16*") #linebreak() #r("17**")], [#khit("2+")], [10 #linebreak() #r("12*")], [-2 #linebreak() #r("-3*")], [2], [-],
+      [Great axe #linebreak() strike], [M], [7 #linebreak() #r("9*") #linebreak() #r("10**")], [#khit(2)], [16 #linebreak() #r("18*")], [-4 #linebreak() #r("-5*")], [D6+2], [-],
+      [Great axe #linebreak() sweep], [M], [14 #linebreak() #r("16*") #linebreak() #r("17**")], [#khit(2)], [10 #linebreak() #r("12*")], [-2 #linebreak() #r("-3*")], [2], [-],
     ))
-    - #r("Khorne auras*") within 6" including self: friendly Khorne Daemons are in Shadow and gain #r("+1 to melee Hit rolls*"). Unmodified 1 still fails.
+    - #r("Hit*") within 6" including self: friendly Khorne Daemons gain Shadow and +1 to melee Hit rolls. Unmodified 1 still fails.
     - *A’rgath, the King of Blades:* own Shadow gives #r("+2 A and S*") on axe (outside Shadow +1 each instead). Within 6" of Skarbrand add 1 A for #r("10 / 17**").
     - *Damaged 1-6W:* -1 Hit cancels own +1 in melee (still 2+). Breath auto-hits.
     - *Relentless Carnage:* end of #p("EITHER PLAYER'S", "Fight"), pick one engaged enemy. Roll #r("8D6"), each 4+ deals 1 mortal wound.
@@ -155,7 +163,6 @@ table(
       [Flamer mouths], [M], [3], [#hit([4+])], [4], [0 #linebreak() #r("-1*")], [1], [-],
     ))
     - *Bounding Leaps:* can shoot after Falling Back.
-    - *Fire Overwatch - 1 CP:* end of #p("THEIR", "Movement"), if unengaged, shoot one visible eligible enemy. Each model with line of sight and range (12") gets #r("D6 automatic hits").
   ]
   #gap
   #card("Flesh Hounds", note: "BEAST | KHORNE | Deep Strike | Home and mobile packs")[
@@ -163,27 +170,28 @@ table(
     #v(1pt)
     #weapons((
       [Burning roar #linebreak() (x1)], [12"], [D6], [-], [4], [0 #linebreak() #r("-1*")], [1], [Ignores Cover, Torrent],
-      [Gore-#linebreak()drenched fangs (x5)], [M], [3 #linebreak() #r("4*")], [#khit("3+")], [5], [-1 #linebreak() #r("-2*")], [1], [-],
+      [Gore-#linebreak()drenched fangs (x5)], [M], [3 #linebreak() #r("4*")], [#khit(3)], [5], [-1 #linebreak() #r("-2*")], [1], [-],
     ))
     - *Per pack:* only the Gore Hound fires the roar.
     - *Collar of Khorne:* #r("3+++*") = FNP 3+ vs *Psychic Attacks only*.
-    - #r("Skarbrand*") within 6" gives +1 melee A and Shadow. #r("Bloodthirster*") within 6" gives +1 melee Hit and Shadow.
     - *Hunters from the Warp:* end of #text(fill: blue, weight: "bold")[THEIR turn], if unengaged, may place this unit into Strategic Reserves. No CP or Shadow required.
   ]
 ][
+  #set text(size: 7.6pt)
+  #set par(leading: 0.61em)
   #card("Skarbrand", note: "MONSTER | KHORNE | Deep Strike | Deadly Demise D6")[
     #stats(([Skarbrand], [10"], [11], [3+/4++], [20], [6+], [5]))
     #v(1pt)
     #weapons((
       [Bellow of fury], [12"], [2D6], [-], [8], [-1 #linebreak() #r("-2*")], [1], [Ignores Cover, Torrent],
-      [Slaughter - strike], [M], [*9* #linebreak() #r("11*")], [#khit("2+")], [16], [-4 #linebreak() #r("-5*")], [6], [-],
-      [Slaughter - sweep], [M], [*17* #linebreak() #r("19*")], [#khit("2+")], [8], [-2 #linebreak() #r("-3*")], [2], [-],
+      [Slaughter - strike], [M], [*9* #linebreak() #r("11*")], [#khit(2)], [16], [-4 #linebreak() #r("-5*")], [6], [-],
+      [Slaughter - sweep], [M], [*17* #linebreak() #r("19*")], [#khit(2)], [8], [-2 #linebreak() #r("-3*")], [2], [-],
     ))
-    - #r("Khorne auras* 6\":") friendly Khorne Daemons gain Shadow and +1 melee A. *Already included above.*
+    - #r("A*") within 6": friendly Khorne Daemons gain Shadow and +1 melee A. *Already included above.*
     - *Murderlust:* can charge after Advancing for free, even outside Shadow.
     - #r("Damaged 1–7W*") adds 2 melee attacks. Use #r("11 strike / 19 sweep"). No Hit penalty.
     - *Rapid Ingress - 1 CP:* end of #p("THEIR", "Movement"), round 2 onwards. Set up from reserves behind cover for the next charge.
-    - Cannot Fly. #r("Bloodthirster*") within 6" gives +1 melee Hit and Shadow.
+    - Cannot Fly.
   ]
   #gap
   #rect(width: 100%, stroke: 2pt + attachment-red, inset: 2pt, radius: 1pt)[
@@ -191,28 +199,24 @@ table(
       #stats(([Skullmaster], [10"], [7], [3+/4++], [6], [7+ #linebreak() #r("6+*")], [2]))
       #v(1pt)
       #weapons((
-        [Blade of blood], [M], [5 #linebreak() #r("6*")], [#khit("2+")], [6], [-2 #linebreak() #r("-3*")], [3], [-],
-        [Juggernaut horn], [M], [4 #linebreak() #r("5*")], [#khit("4+")], [6], [-1 #linebreak() #r("-2*")], [1], [Extra Attacks, Lance, #r("Devs*")],
+        [Blade of blood], [M], [5 #linebreak() #r("6*")], [#khit(2)], [6], [-2 #linebreak() #r("-3*")], [3], [-],
+        [Juggernaut horn], [M], [4 #linebreak() #r("5*")], [#khit(4)], [6], [-1 #linebreak() #r("-2*")], [1], [Extra Attacks, Lance, #r("Devs*")],
       ))
       - *Skullmaster's Fury:* while leading, after unit charges, all its horns gain #r("Devs*") until end of that turn. Keeps this after bodyguards die.
       - *Devastating Charge:* after unit charges, every enemy in its Engagement Range takes a Battle-shock test.
       - #r("Bodyguard buffs*:") icon #r("Ld6+*") and instrument +1 Charge while bearers live. Skullmaster counts for Brass Stampede.
-      - #r("Skarbrand* within 6\":") +1 melee A and Shadow. Horns: Extra Attacks alongside blade. Lance +1 Wound after charge. #r("Bloodthirster*") within 6" gives +1 melee Hit and Shadow.
     ]
     #v(2.8pt)
     #card("Bloodcrushers", note: "MOUNTED | KHORNE | Skullmaster attached | Deep Strike")[
       #stats(([Bloodcrusher], [10"], [7], [3+/5++], [4], [7+ #linebreak() #r("6+*")], [2]))
       #v(1pt)
       #weapons((
-        [Hellblade], [M], [2 #linebreak() #r("3*")], [#khit("3+")], [5], [-2 #linebreak() #r("-3*")], [2], [-],
-        [Juggernaut horn], [M], [4 #linebreak() #r("5*")], [#khit("4+")], [6], [-1 #linebreak() #r("-2*")], [1], [Extra Attacks, Lance, #r("Devs*")],
+        [Hellblade], [M], [2 #linebreak() #r("3*")], [#khit(3)], [5], [-2 #linebreak() #r("-3*")], [2], [-],
+        [Juggernaut horn], [M], [4 #linebreak() #r("5*")], [#khit(4)], [6], [-1 #linebreak() #r("-2*")], [1], [Extra Attacks, Lance, #r("Devs*")],
       ))
       - *Brass Stampede:* after charging, pick one engaged enemy. Roll 1D6 per model in this unit, #r("including the Skullmaster"). Each 4+ deals D3 mortal wounds.
       - #r("Skullmaster*:") while leading, charge gives horns #r("Devs*") until end of that turn. All engaged enemies test Battle-shock.
       - *Icon / instrument:* #r("Ld6+*") and +1 Charge while respective bearers live, including the leader.
-      - *Drop and charge:* with instrument, aim for #r("6+") from just over 6" or #r("8+") from just over 8". Allow for terrain.
-      - *Horns:* attack alongside hellblades. Lance adds 1 to Wound rolls on the charge.
-      - #r("Skarbrand* within 6\":") +1 melee A and Shadow. #r("Bloodthirster*") within 6" gives +1 melee Hit and Shadow.
     ]
   ]
 ]
